@@ -1,10 +1,4 @@
 [
-  "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
-  "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
-  "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-  "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-  "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
-  "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
   "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
   "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=rss_markets_main",
   "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
@@ -498,5 +492,11 @@
   "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
   "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-  "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+  "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors",
+  "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter",
+  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+  "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+  "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+  "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
 ]
